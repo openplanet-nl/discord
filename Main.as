@@ -560,7 +560,10 @@ void Main()
 	print("Initializing Discord...");
 
 #if TMNEXT
-	Discord::Initialize("689165864028864558");
+	//NOTE: Openplanet has no control of this app ID; it is under the control of
+	//      Ubisoft and Nadeo. If changes to the app are needed, this needs to be
+	//      communicated directly with Nadeo.
+	Discord::Initialize("1529514676843577585");
 #elif TURBO
 	Discord::Initialize("500620964195991562");
 #elif FOREVER
